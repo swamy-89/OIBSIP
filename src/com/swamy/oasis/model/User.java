@@ -5,50 +5,50 @@ public class User {
 	private int id;
 	private String username;
 	private String password;
-	private String Role;
+	private String role;
 	
 	public User() {
 		
 	}
 	
-	public User(int id,String username,String password,String Role) {
+	public User(int id,String username,String password,String role) {
 		
 		this.id=id;
 		this.username=username;
 		this.password=password;
-		this.Role=Role;
+		this.role=role;
 		
 		
 	}
 
-	public int getid() {
+	public int getId() {
 		return id;
 	}
-	public void setid() {
+	public void setId(int id) {
 		this.id=id;
 	
 	}
 	
-	public String getusername() {
+	public String getUsername() {
 		return username;
 	}
-	public void setusername() {
+	public void setUsername(String username) {
 		this.username=username;
 	
 	}
 	
-	public String getpassword() {
+	public String getPassword() {
 		return password;
 	}
-	public void setPassword() {
+	public void setPassword(String password) {
 		this.password=password;
 	
 	}
 	public String getRole() {
-		return Role;
+		return role;
 	}
-	public void setRole() {
-		this.Role=Role;
+	public void setRole(String role) {
+		this.role=role;
 	
 	}
 
